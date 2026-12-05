@@ -1,0 +1,15 @@
+{
+  "appName": "Yatvia",
+  "packageName": "com.yatvia.app",
+  "version": "0.1.0",
+  "versionCode": 1,
+  "buildNumber": "1",
+  "publisher": "RG Infotech Solutions",
+  "supportEmail": "info@rginfotechsolutions.com",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.yatvia.app",
+  "websiteUrl": "https://www.rginfotechsolutions.com/apps/YatviaApp/index.html",
+  "downloadUrl": "https://www.rginfotechsolutions.com/apps/YatviaApp/download.html",
+  "privacyPolicyUrl": "https://www.rginfotechsolutions.com/apps/YatviaApp/privacy-policy.html",
+  "termsOfServiceUrl": "https://www.rginfotechsolutions.com/apps/YatviaApp/terms-of-service.html",
+  "dataDeletionUrl": "https://www.rginfotechsolutions.com/apps/YatviaApp/data-deletion.html"
+}

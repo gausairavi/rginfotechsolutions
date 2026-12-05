@@ -24,6 +24,11 @@ This repository hosts the static web portal and dedicated app landing pages, dow
   * [Privacy Policy](apps/KizmoKidsApp/privacy-policy.html)
   * [Terms of Service](apps/KizmoKidsApp/terms-of-service.html)
   * [Data Deletion Request](apps/KizmoKidsApp/data-deletion.html)
+* **[Yatvia](apps/YatviaApp/index.html)**: Discover destinations, plan multi-day trips, and save travel details for offline use.
+  * [Android Availability](apps/YatviaApp/download.html)
+  * [Privacy Policy](apps/YatviaApp/privacy-policy.html)
+  * [Terms of Service](apps/YatviaApp/terms-of-service.html)
+  * [Data Deletion](apps/YatviaApp/data-deletion.html)
 * **[PR Recipe Hub](https://prrecipehub.com/)**: Culinary platform connecting home cooks with step-by-step recipes.
   * [Live Web Platform](https://prrecipehub.com/)
   * [Google Play Store](https://play.google.com/store/apps/details?id=com.prrecipehub.app)

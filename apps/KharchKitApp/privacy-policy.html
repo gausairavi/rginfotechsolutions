@@ -660,32 +660,18 @@
     <section class="policy-section">
       <h2>4. Third-Party Services &amp; Monetization Disclosures</h2>
 
-      <h3>A. Google Play In-App Billing (KharchKit Pro)</h3>
-      <p>
-        KharchKit offers an optional auto-renewing subscription (<strong>KharchKit Pro</strong>) to unlock advanced tools such as PDF reports, Biometric Lock, and an ad-free experience.
-      </p>
-      <ul>
-        <li>All payment processing is executed exclusively through <strong>Google Play Billing</strong> provided by Google LLC.</li>
-        <li>Google handles and stores your payment instruments (credit cards, UPI, Google Play balance) according to the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" style="color: var(--primary);">Google Privacy Policy</a>.</li>
-        <li>RG Infotech Solutions and KharchKit never receive, process, or store your credit card numbers or banking details.</li>
-        <li>KharchKit receives only an anonymized subscription purchase token and entitlement status from the Google Play Store API to unlock Pro features.</li>
-      </ul>
-
-      <h3>B. Google AdMob (Free Tier Only)</h3>
-      <p>
-        To keep KharchKit freely accessible, the Free tier displays non-intrusive banner advertisements served by <strong>Google AdMob</strong> (<code>react-native-google-mobile-ads</code>).
-      </p>
+      <h3>A. Google AdMob</h3>
+      <p>KharchKit is free to use and supported by Google AdMob advertising.</p>
       <ul>
         <li><strong>Zero Financial Sharing:</strong> KharchKit strictly <strong>never</strong> shares transaction figures, category names, budgets, or personal financial notes with Google AdMob.</li>
         <li><strong>Non-Personalized Ads by Default:</strong> We request non-personalized ads (<code>requestNonPersonalizedAdsOnly: true</code>).</li>
         <li><strong>Family-Safe Content Rating:</strong> Global ad requests enforce <code>MaxAdContentRating.G</code>, ensuring child- and family-appropriate content.</li>
         <li><strong>AdMob Data Processing:</strong> Google AdMob may collect standard device identifiers (e.g., Android Advertising ID) and technical diagnostics for fraud prevention and ad delivery in accordance with Google's advertising policies.</li>
-        <li><strong>Ad-Free Pro Guarantee:</strong> When KharchKit Pro is active, Google AdMob is completely disabled and zero advertising network requests are initiated.</li>
       </ul>
 
-      <h3>C. European &amp; UK User Consent (Google UMP)</h3>
+      <h3>B. Advertising Privacy Choices (Google UMP)</h3>
       <p>
-        For users in the European Economic Area (EEA) and the United Kingdom, KharchKit integrates Google's User Messaging Platform (UMP) to present GDPR and ePrivacy consent choices. You can review or adjust your advertising consent choices at any time inside the app under <strong>Settings &gt; Subscription &amp; Plan &gt; Ad Privacy Options</strong>.
+        For users in the European Economic Area (EEA) and the United Kingdom, KharchKit integrates Google's User Messaging Platform (UMP) to present GDPR and ePrivacy consent choices. You can review or adjust your advertising consent choices at any time inside the app under <strong>Settings &gt; App Access &amp; Ad Privacy &gt; Ad Privacy Options</strong>.
       </p>
     </section>
 
@@ -698,7 +684,7 @@
       <ul>
         <li><strong>Local JSON Backup Files (<code>.kbackup</code>):</strong> You can generate a complete snapshot of your transactions, categories, and budgets in a standardized JSON structure. This file is written temporarily to your app cache and transferred via Android's native share sheet (<code>expo-sharing</code>) to whatever destination you select (e.g. internal device folder, personal Google Drive, or SD card). Backups never contain payment tokens or biometric credentials.</li>
         <li><strong>CSV Spreadsheet Exports:</strong> You can export transactions into CSV format for analysis in Excel or Google Sheets. KharchKit automatically sanitizes cell values to guard against CSV formula injection attacks.</li>
-        <li><strong>PDF Financial Reports (Pro):</strong> You can generate stylized monthly and category spending reports. PDFs are compiled locally on your device using <code>expo-print</code> and shared through the system share sheet.</li>
+        <li><strong>PDF Financial Reports:</strong> You can generate stylized monthly and category spending reports. PDFs are compiled locally on your device using <code>expo-print</code> and shared through the system share sheet.</li>
       </ul>
     </section>
 
@@ -718,12 +704,12 @@
             <tr>
               <td><code>INTERNET</code></td>
               <td>Normal</td>
-              <td>Required strictly for Google Play In-App Billing verification and AdMob banner ads on the Free tier. Core expense tracking operates 100% offline.</td>
+              <td>Used for Google AdMob advertising and consent. Core expense tracking works offline.</td>
             </tr>
             <tr>
               <td><code>USE_BIOMETRIC</code> / <code>USE_FINGERPRINT</code></td>
               <td>Normal</td>
-              <td>Used exclusively to prompt the native Android BiometricPrompt dialogue when Biometric App Lock is enabled in Pro.</td>
+              <td>Used exclusively to prompt the native Android BiometricPrompt dialogue when Biometric App Lock is enabled.</td>
             </tr>
             <tr>
               <td><code>POST_NOTIFICATIONS</code> / <code>VIBRATE</code></td>
@@ -745,7 +731,7 @@
         Because your records reside entirely on your personal hardware, you retain full control over their lifecycle:
       </p>
       <ul>
-        <li><strong>One-Tap In-App Data Wipe:</strong> Navigate to <strong>Settings &gt; Privacy &amp; Data &gt; "Erase All Data"</strong> to trigger an atomic wipe of all local data tables (expenses, budgets, custom categories, recurring rules).</li>
+        <li><strong>One-Tap In-App Data Wipe:</strong> Navigate to <strong>Settings &gt; Privacy &amp; Data &gt; "Erase All Financial Data"</strong> to trigger an atomic wipe of all local data tables (expenses, budgets, custom categories, recurring rules).</li>
         <li><strong>System Storage Reset:</strong> You can clear all data at the operating system level at any time via <code>Android Settings &gt; Apps &gt; KharchKit &gt; Storage &gt; Clear Storage</code>.</li>
         <li><strong>Uninstalling KharchKit:</strong> Removing the app from your device automatically destroys the application sandbox and all stored data files permanently.</li>
       </ul>
